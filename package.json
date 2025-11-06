@@ -1,0 +1,19 @@
+{
+  "name": "microservices-banking-app",
+  "version": "1.0.0",
+  "description": "Microservices-based banking application with Node.js, Express, and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd services/service-registry && npm install && cd ../config-service && npm install && cd ../customer-service && npm install && cd ../account-service && npm install && cd ../api-gateway && npm install",
+    "build-all": "cd services/service-registry && npm run build && cd ../config-service && npm run build && cd ../customer-service && npm run build && cd ../account-service && npm run build && cd ../api-gateway && npm run build",
+    "start:registry": "cd services/service-registry && npm start",
+    "start:config": "cd services/config-service && npm start",
+    "start:customer": "cd services/customer-service && npm start",
+    "start:account": "cd services/account-service && npm start",
+    "start:gateway": "cd services/api-gateway && npm start"
+  },
+  "keywords": ["microservices", "banking", "nodejs", "express", "typescript"],
+  "author": "",
+  "license": "ISC"
+}
+
